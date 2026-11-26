@@ -1,4 +1,4 @@
-# Exercice de troubleshooting DNS
+# Exercice de troubleshooting DNS situation 1
 * Auteur : Espion_Charles
 * Date 26/11/2026
 * Usage IAGS : none
